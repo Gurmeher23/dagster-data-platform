@@ -1,0 +1,5 @@
+dagster>=1.13
+duckdb>=0.10
+pandas>=2.0
+pytest>=8.0
+# dbt-duckdb and dagster-dbt wire the same assets to dbt models in production (see README)
